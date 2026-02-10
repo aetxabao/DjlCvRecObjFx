@@ -1,0 +1,80 @@
+Persona
+Bicicleta
+Coche
+Motocicleta
+Avión
+Autobús
+Tren
+Camión
+Barco
+Semáforo
+Boca de incendios
+Señal de stop
+Parquímetro
+Banco
+Pájaro
+Gato
+Perro
+Caballo
+Oveja
+Vaca
+Elefante
+Oso
+Cebra
+Jirafa
+Mochila
+Paraguas
+Bolso
+Corbata
+Maleta
+Drisbee
+Esquís
+Snowboard
+Balón deportivo
+Cometa
+Bate de béisbol
+Guante de béisbol
+Monopatín
+Tabla de surf
+Raqueta de tenis
+Botella
+Copa de vino
+Taza
+Tenedor
+Cuchillo
+Cuchara
+Tazón
+Plátano
+Manzana
+Sándwich
+Naranja
+Brócoli
+Zanahoria
+Perro caliente
+Pizza
+Donut
+Pastel
+Silla
+Sofá
+Planta en maceta
+Cama
+Mesa de comedor
+Inodoro
+Televisor
+Portátil
+Ratón
+Control remoto
+Teclado
+Celular teléfono
+Microondas
+Horno
+Tostadora
+Fregadero
+Nevera
+Libro
+Reloj
+Jarrón
+Tijeras
+Oso de peluche
+Secador de pelo
+Cepillo de dientes

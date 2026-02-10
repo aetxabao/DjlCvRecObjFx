@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.RadioButton?>
+<?import javafx.scene.control.ToggleGroup?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<GridPane hgap="10.0" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="900.0" vgap="10.0" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="edu.masanz.da.dcrof.controller.DcrofController">
+    <columnConstraints>
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+        <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
+    </columnConstraints>
+    <rowConstraints>
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+        <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
+    </rowConstraints>
+    <children>
+        <ScrollPane fx:id="mainScrollPane" prefHeight="150.0" prefWidth="200.0" GridPane.columnSpan="2" GridPane.rowSpan="5"
+                    pannable="true" xmlns:fx="http://javafx.com/fxml/1">
+            <content>
+                <StackPane fx:id="stackPane" prefHeight="150.0" prefWidth="200.0" GridPane.columnSpan="2" GridPane.rowSpan="5" />
+            </content>
+        </ScrollPane>
+
+        <VBox prefHeight="200.0" prefWidth="100.0" spacing="10.0" GridPane.columnIndex="2" GridPane.halignment="CENTER" GridPane.rowSpan="5" GridPane.valignment="CENTER">
+            <children>
+                <Button fx:id="loadButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#loadImage" text="Load image" />
+                <Button fx:id="detectButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#detectObjects" text="Detect objects" />
+                <HBox alignment="CENTER">
+                    <children>
+                        <RadioButton fx:id="objectsRadioButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" selected="true" text="Objects" wrapText="true" HBox.hgrow="ALWAYS">
+                            <toggleGroup>
+                                <ToggleGroup fx:id="modeToggleGroup" />
+                            </toggleGroup></RadioButton>
+                        <RadioButton fx:id="classesRadioButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" text="Classes" toggleGroup="$modeToggleGroup" wrapText="true" HBox.hgrow="ALWAYS" />
+                    </children>
+                    <padding>
+                        <Insets left="10.0" right="1.0" />
+                    </padding>
+                </HBox>
+                <ListView fx:id="objectListView" maxWidth="1.7976931348623157E308" />
+                <Button fx:id="showButton" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#showObjects" text="Show all objects" />
+                <Button fx:id="clearButto" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#clearObjects" text="Clear selection" />
+            </children>
+        </VBox>
+    </children>
+    <padding>
+        <Insets bottom="10.0" left="10.0" right="10.0" top="10.0" />
+    </padding>
+</GridPane>
